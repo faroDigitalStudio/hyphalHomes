@@ -1,0 +1,770 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hyphal Homes | Fungal Art, Living Materials &amp; Biodesign</title>
+  <meta name="description" content="Hyphal Homes explores mushroom-grown art, spalted wood, sculptural objects, and mycelium materials for the spaces we inhabit. A Hyphal Farms venture.">
+  <meta name="theme-color" content="#29362e">
+  <link rel="canonical" href="https://hyphal.homes/">
+
+  <!-- Current emblem: assets/img/logo.png -->
+  <link rel="icon" type="image/png" href="assets/img/logo.png">
+  <link rel="apple-touch-icon" href="assets/img/logo.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Hyphal Homes">
+  <meta property="og:title" content="Hyphal Homes | Some Things Are Better Grown">
+  <meta property="og:description" content="Fungal art and objects for the home. Living materials for what comes next.">
+  <meta property="og:url" content="https://hyphal.homes/">
+  <meta property="og:image" content="https://hyphal.homes/assets/img/hero.png">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&amp;family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+
+  <!-- Original UpConstruction / BootstrapMade assets, retained -->
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+  <link href="assets/vendor/fontawesome-free/css/all.min.css" rel="stylesheet">
+  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+  <link href="assets/css/main.css" rel="stylesheet">
+
+  <!-- Page-specific refinements. Main CSS and JS remain unchanged. -->
+  <style>
+    :root {
+      --default-font: "Manrope", sans-serif;
+      --heading-font: "Cormorant Garamond", Georgia, serif;
+      --nav-font: "Manrope", sans-serif;
+      --background-color: #faf8f4;
+      --default-color: #49534c;
+      --heading-color: #29362e;
+      --accent-color: #a97b55;
+      --surface-color: #fffdf9;
+      --contrast-color: #fff;
+      --nav-color: rgba(255,255,255,.88);
+      --nav-hover-color: #fff;
+      --nav-mobile-background-color: #fffdf9;
+      --nav-dropdown-background-color: #fffdf9;
+      --nav-dropdown-color: #29362e;
+      --nav-dropdown-hover-color: #9a6d49;
+    }
+    body { letter-spacing: .005em; }
+    h1, h2, h3, h4, h5 { letter-spacing: -.015em; }
+    .light-background { --background-color: #f0eee7; --surface-color: #fffdf9; }
+    .dark-background { --background-color: #26332b; --default-color: #f7f1e9; --heading-color: #fffaf1; --surface-color: #36463a; }
+    .section { padding: 90px 0; }
+    .section-title { text-align: left; padding-bottom: 36px; }
+    .section-title h2 { font-size: clamp(2.6rem, 4.5vw, 4.25rem); font-weight: 600; line-height: 1; margin: 10px 0 15px; }
+    .section-title h2::before, .section-title h2::after { display: none; }
+    .section-title p { max-width: 660px; line-height: 1.85; font-size: .96rem; }
+    .eyebrow { display: inline-block; font: 700 .69rem/1.4 var(--default-font); text-transform: uppercase; letter-spacing: .20em; color: #a47753; }
+    .eyebrow.light { color: #e1c2a0; }
+    .pill-row { display: flex; flex-wrap: wrap; gap: 8px; }
+    .idea-pill { font: 700 .68rem/1.2 var(--default-font); letter-spacing: .06em; text-transform: uppercase; border: 1px solid #d8d3c7; border-radius: 999px; padding: 8px 13px; color: #5e665d; background: #fffdf9; }
+    .text-link { display: inline-flex; align-items: center; gap: 9px; font: 800 .79rem/1.4 var(--default-font); letter-spacing: .06em; text-transform: uppercase; color: #8e6546; }
+    .text-link:hover { color: #29362e; }
+    .text-link i { font-size: 1.1rem; }
+
+    /* Header: logo is the home/top link; no separate Home nav item. */
+    .header { padding: 14px 0; }
+    .header .logo { gap: 12px; }
+    .brand-emblem { display: inline-flex; align-items: center; justify-content: center; flex: 0 0 52px; width: 52px; height: 52px; overflow: hidden; border-radius: 50%; background: #fdf8f3; border: 1px solid rgba(220,190,155,.85); box-shadow: 0 2px 12px rgba(0,0,0,.12); }
+    .header .logo .sitename { color: #fff; font-family: var(--nav-font); font-size: 17px; font-weight: 800; letter-spacing: .10em; text-transform: uppercase; }
+    .header .logo .sitename span { display: block; color: #e4c8ab; font-family: inherit; font-size: 10px; letter-spacing: .32em; line-height: 1.6; font-weight: 700; padding: 0; }
+    .scrolled .header { --background-color: rgba(250,248,244,.97); --nav-color: #4d594e; --nav-hover-color: #7c583c; }
+    .scrolled .header .logo .sitename { color: #29362e; }
+    .scrolled .header .logo .sitename span { color: #8d6c52; }
+    .navmenu a { text-decoration: none; }
+    @media (min-width: 1200px) {
+      .navmenu > ul > li { padding: 15px 12px; }
+      .navmenu a, .navmenu a:focus { font-size: 12px; letter-spacing: .07em; }
+      .navmenu .nav-shop { color: #fff; background: #9b7352; border-radius: 3px; padding: 12px 19px; }
+      .navmenu .nav-shop:hover, .navmenu .nav-shop:focus { background: #b38762; color: #fff; }
+      .navmenu > ul > li > a.nav-shop::before { display: none; }
+    }
+    .mobile-nav-toggle { color: #fff; }
+    .scrolled .mobile-nav-toggle { color: #29362e; }
+
+    /* Image-led hero with a single deliberate frame, not a construction carousel. */
+    .hero { min-height: 790px; height: 95svh; max-height: 1050px; display: flex; align-items: center; justify-content: flex-start; background: #26332b; }
+    .hero::before { content: ""; position: absolute; inset: 0; z-index: 2; background: linear-gradient(90deg, rgba(18,29,23,.87) 0%, rgba(18,29,23,.67) 48%, rgba(18,29,23,.18) 100%), linear-gradient(0deg, rgba(18,29,23,.36), transparent 45%); }
+    .hero .hero-image { display: block; position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center; }
+    .hero .info { padding: 125px 0 95px; position: relative; z-index: 3; }
+    .hero .hero-copy { max-width: 735px; }
+    .hero h1 { font-size: clamp(4.4rem, 8.2vw, 8.25rem); line-height: .86; color: #fffaf1; font-weight: 500; max-width: 750px; margin: 25px 0 28px; }
+    .hero .info p { font-size: clamp(1rem, 1.7vw, 1.2rem); line-height: 1.9; max-width: 540px; color: #f3eee5; margin-bottom: 32px; }
+    .hero .hero-detail { color: rgba(255,250,242,.7); font: 600 .7rem/1.6 var(--default-font); letter-spacing: .14em; text-transform: uppercase; margin-top: 20px; }
+    .button-solid { display: inline-flex; align-items: center; justify-content: center; gap: 18px; padding: 16px 25px; border-radius: 3px; background: #bb906d; color: #18281e; font: 800 .77rem/1.3 var(--default-font); text-transform: uppercase; letter-spacing: .10em; transition: .25s ease; }
+    .button-solid:hover { background: #e5ba94; color: #18281e; transform: translateY(-2px); }
+    .hero .scroll-hint { position: absolute; left: 0; bottom: -50px; font: 600 .65rem/1.2 var(--default-font); letter-spacing: .18em; color: rgba(255,255,255,.7); text-transform: uppercase; }
+
+    /* Collection cards reuse the supplied .constructions structure. */
+    .collections .card-item { background: #fffdf9; border: 1px solid #e7e1d6; height: 100%; overflow: hidden; }
+    .collections .card-bg { min-height: 340px; }
+    .collections .card-bg img { transition: transform .7s ease; }
+    .collections .card-item:hover .card-bg img { transform: scale(1.055); }
+    .collections .card-body { padding: 32px; }
+    .collections .card-item h3 { font-size: 2.45rem; line-height: 1.05; font-weight: 600; margin: 10px 0 17px; }
+    .collections .card-item p { font-size: .88rem; line-height: 1.85; margin-bottom: 24px; }
+    .card-index { font: 800 .68rem/1 var(--default-font); color: #ad8664; letter-spacing: .17em; }
+    .collections .concept-note { font-size: .83rem; color: #77786e; margin-top: 22px; }
+    .shop-ribbon { margin-top: 45px; border-top: 1px solid #dcd7ce; padding-top: 25px; display: flex; align-items: center; justify-content: space-between; gap: 24px; flex-wrap: wrap; }
+    .shop-ribbon p { margin: 0; font-size: .9rem; line-height: 1.8; max-width: 650px; }
+
+    /* Materials and systems reuse template's split-image feature conventions. */
+    .materials .features-image, .vision .features-image { position: relative; min-height: 540px; overflow: hidden; }
+    .materials .features-image img, .vision .features-image img { position: absolute; width: 100%; height: 100%; inset: 0; object-fit: cover; }
+    .feature-copy { padding: 25px 0 25px 22px; }
+    .feature-copy h2 { font-size: clamp(2.9rem, 4.7vw, 4.65rem); line-height: .97; font-weight: 600; margin: 15px 0 24px; }
+    .feature-copy > p { line-height: 1.9; max-width: 525px; font-size: .92rem; }
+    .phase-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px 22px; margin-top: 32px; }
+    .phase { border-top: 1px solid #d6d2c8; padding-top: 17px; }
+    .phase strong { display: block; color: #29362e; font-size: .82rem; letter-spacing: .03em; margin-bottom: 8px; }
+    .phase span { font-size: .79rem; line-height: 1.7; display: block; }
+    .materials .material-note { margin-top: 23px; color: #787b70; font-size: .8rem; }
+    .vision .feature-copy { padding-left: 0; padding-right: 25px; }
+    .horizon-list { margin-top: 30px; }
+    .horizon-item { padding: 20px 0; border-top: 1px solid #d9d7cf; display: grid; grid-template-columns: 43px 1fr; gap: 15px; }
+    .horizon-item i { color: #a67853; font-size: 1.45rem; line-height: 1.5; }
+    .horizon-item h3 { font-family: var(--default-font); letter-spacing: 0; font-weight: 800; font-size: .88rem; margin-bottom: 7px; }
+    .horizon-item p { font-size: .83rem; line-height: 1.75; margin: 0; }
+
+    /* One short story section connects the studio to Hyphal Farms. */
+    .studio { background: #2b392f; color: #eeeae0; position: relative; }
+    .studio h2 { color: #fff9ef; font-size: clamp(2.95rem, 5vw, 5rem); line-height: 1; font-weight: 500; max-width: 780px; margin: 15px 0 22px; }
+    .studio p { color: #d6dcd2; font-size: .94rem; line-height: 1.95; max-width: 600px; }
+    .studio .text-link { color: #e1b992; }
+    .studio .text-link:hover { color: #fff9ef; }
+    .studio-kicker { border-left: 1px solid #b48c68; padding-left: 25px; margin-top: 25px; }
+    .studio-kicker span { color: #c0cabe; font-size: .78rem; line-height: 1.8; display: block; }
+
+    /* Formspark inquiry. Form retains UpConstruction's .get-started CSS hooks. */
+    .inquiry .form-intro { padding: 15px 45px 15px 0; }
+    .inquiry h2 { font-size: clamp(3rem, 4.8vw, 5rem); font-weight: 600; line-height: 1; margin: 15px 0 26px; }
+    .inquiry .form-intro p { font-size: .91rem; line-height: 1.9; }
+    .inquiry .contact-email { margin-top: 28px; }
+    .inquiry .php-email-form { background: #f0eee7; padding: 38px; }
+    .inquiry .php-email-form h3 { color: #29362e; font: 800 .75rem/1.4 var(--default-font); letter-spacing: .15em; text-transform: uppercase; margin-bottom: 20px; }
+    .inquiry .php-email-form label { font: 800 .69rem/1.3 var(--default-font); letter-spacing: .07em; color: #576054; text-transform: uppercase; margin-bottom: 8px; }
+    .inquiry .php-email-form .form-control, .inquiry .php-email-form .form-select { min-height: 48px; border: 1px solid #d5d1c7; border-radius: 2px; background: #fffdf9; font-size: .88rem; color: #29362e; padding: 12px 14px; box-shadow: none; }
+    .inquiry .php-email-form textarea.form-control { min-height: 145px; resize: vertical; }
+    .inquiry .php-email-form .form-control:focus, .inquiry .php-email-form .form-select:focus { border-color: #aa7c58; outline: 1px solid #aa7c58; }
+    .inquiry .php-email-form button[type=submit] { background: #a97b55; color: #fff; padding: 14px 26px; border-radius: 3px; font: 800 .75rem/1.3 var(--default-font); letter-spacing: .1em; text-transform: uppercase; }
+    .inquiry .php-email-form button[type=submit]:hover { background: #876244; }
+    .inquiry .php-email-form button[type=submit]:disabled { opacity: .62; cursor: wait; }
+    .inquiry .form-feedback { margin: 14px 0 0; font-size: .85rem; line-height: 1.7; }
+    .inquiry .form-feedback[data-state=success] { color: #1e6945; }
+    .inquiry .form-feedback[data-state=error] { color: #9d3f35; }
+    .inquiry .bot-field { position: absolute; left: -9999px; opacity: 0; height: 0; width: 0; pointer-events: none; }
+
+    /* Compact, intentional footer: no invented social profiles or dead links. */
+    .footer { background: #202d25 !important; color: #d6d7cd; }
+    .footer::before { display: none; }
+    .footer .footer-top { padding-top: 48px; }
+    .footer .footer-about .logo img { max-height: 72px; width: 72px; border-radius: 3px; background: #fdf8f3; object-fit: cover; }
+    .footer .footer-about .logo span { color: #fff8ef; font: 800 17px/1.3 var(--default-font); letter-spacing: .09em; text-transform: uppercase; }
+    .footer .footer-about p { color: #b9c4ba; font: 400 .82rem/1.9 var(--default-font); max-width: 330px; margin-top: 16px; }
+    .footer h4 { color: #fff8ef; font: 800 .73rem/1.3 var(--default-font); letter-spacing: .12em; text-transform: uppercase; }
+    .footer .footer-links ul a { color: #c4c9c0; line-height: 1.5; }
+    .footer .footer-links ul a:hover { color: #e5b68c; }
+    .footer .copyright { border-color: rgba(255,255,255,.12); font-size: .75rem; padding-top: 22px; }
+    .footer .copyright .copyright-inner { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+    .footer .copyright a { color: #dcb48e; }
+    .scroll-top { background: #a97b55; }
+
+    @media (max-width: 1199px) {
+      .mobile-nav-active .mobile-nav-toggle { color: #fff; }
+      .navmenu .nav-shop { color: #8e6645; }
+      .feature-copy { padding-left: 0; }
+    }
+    @media (max-width: 991px) {
+      .hero { min-height: 730px; height: 85svh; }
+      .hero .hero-copy { max-width: 690px; }
+      .hero::before { background: linear-gradient(90deg, rgba(18,29,23,.89), rgba(18,29,23,.48)); }
+      .materials .features-image, .vision .features-image { min-height: 400px; }
+      .feature-copy, .vision .feature-copy { padding: 15px 0; }
+      .inquiry .form-intro { padding-right: 0; }
+    }
+    @media (max-width: 767px) {
+      .section { padding: 66px 0; }
+      .header .logo .sitename { font-size: 14px; }
+      .brand-emblem { width: 43px; height: 43px; flex-basis: 43px; }
+      .hero { min-height: 655px; height: 88svh; }
+      .hero .info { padding: 135px 18px 85px; }
+      .hero h1 { font-size: clamp(3.8rem, 14vw, 5.6rem); }
+      .hero .info p { font-size: .97rem; }
+      .hero .scroll-hint { bottom: -40px; }
+      .collections .card-bg { min-height: 285px; }
+      .collections .card-body { padding: 27px; }
+      .phase-grid { gap: 13px; }
+      .inquiry .php-email-form { padding: 24px; }
+      .footer .footer-about .logo img { width: 60px; max-height: 60px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .button-solid, .collections .card-bg img { transition: none; }
+    }
+
+    /* Refinements for this HTML iteration; overrides the existing main.css as needed. */
+    html body .brand-emblem { display: inline-flex; align-items: center; justify-content: center; border-radius: 50%; background: #fdf8f3; background-image: none; overflow: hidden; }
+    html body .header .logo .brand-emblem img,
+    html body .footer .footer-about .logo .brand-emblem img { display: block; flex: 0 0 auto; width: 100%; height: 100%; max-width: none; max-height: none; margin: 0; padding: 0; border: 0; border-radius: 0; object-fit: cover; object-position: center; transform: translateY(3px) scale(1.20); background: transparent; }
+    html body .hero .hero-pills { margin: -5px 0 30px; gap: 8px; }
+    html body .hero .hero-pills .idea-pill { background: rgba(246,242,233,.1); color: #fbf3e6; border: 1px solid rgba(246,242,233,.33); backdrop-filter: blur(3px); }
+    html body .hero .info p strong { font-weight: 750; color: #f4d5ad; }
+    html body .collections .card-item h3 { margin-top: 3px; }
+    html body .collections .card-item p strong { color: #3f5544; font-weight: 800; }
+    html body .materials .phase { display: flex; flex-direction: column; align-items: flex-start; gap: 0; transition: background .25s ease, transform .25s ease; }
+    html body .materials .phase:hover { background: #fffdf9; transform: translateY(-3px); }
+    html body .materials .phase span.phase-icon { display: inline-flex; width: 42px; height: 42px; align-items: center; justify-content: center; margin: 0 0 14px; color: #9a6e4c; background: #efe3d5; border-radius: 3px; font-size: 1.5rem; line-height: 1; }
+    html body .materials .phase span.phase-icon i { line-height: 1; }
+    html body .materials .phase strong { font-size: .83rem; margin-bottom: 7px; }
+    html body .materials .phase span b { color: #36493d; font-weight: 800; }
+    html body .materials .phase span.phase-tag { display: inline-block; margin: auto 0 0; padding: 6px 9px; border-radius: 999px; background: #e7e1d5; color: #5a665a; font: 800 .58rem/1.3 var(--default-font); letter-spacing: .065em; text-transform: uppercase; }
+    html body .materials .phase > span:not(.phase-icon):not(.phase-tag) { margin-bottom: 15px; }
+    html body .vision .horizon-item { grid-template-columns: 62px minmax(0, 1fr); align-items: center; gap: 17px; }
+    html body .vision .horizon-item .horizon-icon { display: flex; justify-content: center; align-items: center; width: 58px; height: 58px; border-radius: 3px; background: #ede9df; }
+    html body .vision .horizon-item .horizon-icon i { color: #986f4d; font-size: 2.2rem; line-height: 1; padding: 0; }
+    html body .studio .farm-button { margin-top: 6px; gap: 11px; }
+    html body .studio .farm-button i { font-size: 1.1rem; line-height: 1; }
+    html body .opportunity-grid { display: grid; gap: 10px; margin-top: 30px; }
+    html body .opportunity-tile { display: flex; align-items: center; gap: 17px; padding: 15px 18px; background: #f1eee7; border: 1px solid #e6e0d5; border-left: 3px solid #b38962; }
+    html body .opportunity-tile > i { font-size: 1.55rem; color: #926e50; line-height: 1; flex: 0 0 30px; }
+    html body .opportunity-tile strong { display: block; color: #334237; font: 800 .77rem/1.45 var(--default-font); }
+    html body .opportunity-tile span { display: block; color: #6c746b; font: 500 .72rem/1.55 var(--default-font); }
+    html body .inquiry .contact-email { margin-top: 24px; }
+    html body .inquiry-form-shell { position: relative; isolation: isolate; padding: 16px 0 0 16px; }
+    html body .inquiry-form-shell::before { content: ''; position: absolute; z-index: -1; inset: 0 16px 16px 0; border: 1px solid #c9bca8; background-color: #e6dccf; background-image: linear-gradient(#cfc2b0 1px, transparent 1px), linear-gradient(90deg, #cfc2b0 1px, transparent 1px); background-size: 29px 29px; border-radius: 3px; }
+    html body .inquiry form.php-email-form { position: relative; background: #f1eee7; box-shadow: 0 12px 35px rgba(49,55,43,.06); }
+    html body .inquiry form.php-email-form h3 { font: 600 clamp(1.85rem, 3vw, 2.6rem)/1.15 var(--heading-font); letter-spacing: -.015em; text-transform: none; margin: 8px 0 25px; }
+    html body .inquiry .form-topline { display: flex; align-items: center; justify-content: space-between; }
+    html body .inquiry .form-topline i { font-size: 1.4rem; color: #b08a69; }
+    html body .inquiry form.php-email-form .optional-label { font: 500 .61rem/1.3 var(--default-font); letter-spacing: 0; color: #8a8e81; text-transform: none; }
+    html body .inquiry form.php-email-form button[type='submit'] { gap: 10px; }
+    html body .footer .footer-about p { font-size: .83rem; color: #d6dcd1; margin-top: 18px; }
+    html body .footer .ecosystem-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 12px; row-gap: 2px; padding: 0; }
+    html body .footer .ecosystem-grid li { min-width: 0; }
+    html body .footer .ecosystem-grid a { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; font-size: .79rem; }
+    html body .footer .ecosystem-grid a i { color: #d6ab86; font-size: 1.05rem; line-height: 1; width: 20px; padding: 0; }
+    html body .footer .footer-email { display: inline-flex; gap: 9px; align-items: center; margin-top: 13px; color: #d7dacf; font: 650 .81rem/1.5 var(--default-font); }
+    html body .footer .footer-email i { color: #e0b795; font-size: 1.05rem; }
+    html body .footer .footer-email:hover { color: #f7d4b7; }
+    @media (max-width: 575px) {
+      html body .hero .hero-pills { gap: 6px; }
+      html body .hero .hero-pills .idea-pill { padding: 6px 9px; font-size: .56rem; }
+      html body .vision .horizon-item { grid-template-columns: 53px minmax(0, 1fr); gap: 12px; }
+      html body .vision .horizon-item .horizon-icon { width: 48px; height: 48px; }
+      html body .vision .horizon-item .horizon-icon i { font-size: 1.85rem; }
+      html body .inquiry-form-shell { padding: 11px 0 0 11px; }
+      html body .footer .ecosystem-grid { grid-template-columns: minmax(0,1fr); }
+    }
+
+    /* This iteration: full-width materials heading, matched imagery, and a tighter farm/footer. */
+    html body .hero h1 .hero-grown {
+      color: #ebc49f;
+      text-decoration-line: underline;
+      text-decoration-color: rgba(226,174,128,.82);
+      text-decoration-thickness: .045em;
+      text-underline-offset: .075em;
+    }
+    html body .materials .material-heading { margin-bottom: 32px; }
+    html body .materials .material-heading h2 {
+      color: #29392e;
+      font-size: clamp(3rem, 4.9vw, 5rem);
+      font-weight: 500;
+      letter-spacing: -.023em;
+      line-height: 1.01;
+      margin: 13px 0 17px;
+      max-width: 1100px;
+    }
+    html body .materials .material-heading p { color: #5f6b60; font: 500 .92rem/1.82 var(--default-font); max-width: 900px; margin: 0; }
+    html body .materials .material-heading p strong { color: #314538; }
+    html body .materials .materials-layout { align-items: stretch; }
+    html body .materials .phase-column { display: flex; }
+    html body .materials .phase-grid {
+      width: 100%; height: 100%; margin-top: 0;
+      grid-template-rows: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+    }
+    html body .materials .phase { height: 100%; }
+    html body .vision .vision-layout { align-items: stretch; }
+    html body .vision .features-image { align-self: stretch; }
+    html body section#studio.studio { padding-block: clamp(66px, 7vw, 96px); }
+    html body .studio .farm-content { padding: 10px 24px 10px 0; }
+    html body .studio .farm-image {
+      position: relative; height: 100%; min-height: 365px; overflow: hidden;
+      border: 1px solid rgba(255,255,255,.13);
+      border-radius: 3px; background: #3a483b;
+    }
+    html body .studio .farm-image img { position: absolute; inset: 0; width: 100%; height: 100%; display: block; object-fit: cover; object-position: center; }
+    html body .footer .footer-top { padding-top: 36px; }
+    html body .footer .footer-links { margin-bottom: 6px; }
+    html body .footer .footer-about p { margin-top: 10px; }
+    html body .footer .ecosystem-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1px 12px; }
+    html body .footer .copyright { padding-block: 17px; }
+    @media (min-width: 992px) {
+      html body .materials .features-image { min-height: 460px; }
+      html body .vision .features-image { min-height: 0; }
+    }
+    @media (max-width: 991px) {
+      html body .materials .material-heading { margin-bottom: 25px; }
+      html body .materials .phase-grid { height: auto; grid-template-rows: auto; }
+      html body .vision .features-image { min-height: 420px; }
+      html body .studio .farm-content { padding: 5px 0; }
+      html body .studio .farm-image { min-height: 365px; }
+      html body .footer .ecosystem-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 767px) {
+      html body .studio .farm-image { min-height: 290px; }
+      html body .vision .features-image { min-height: 370px; }
+    }
+    @media (max-width: 410px) {
+      html body .materials .phase-grid { grid-template-columns: minmax(0, 1fr); }
+      html body .footer .ecosystem-grid { grid-template-columns: minmax(0, 1fr); }
+    }
+
+    /* Aligned research tiles: single-line icon/title, separated focus pills. */
+    html body .materials .phase {
+      display: flex; flex-direction: column; align-items: stretch;
+      gap: 0; padding: 21px 19px 20px; min-width: 0;
+    }
+    html body .materials .phase-heading {
+      display: flex; align-items: center; gap: 12px;
+      margin-bottom: 14px; min-width: 0;
+    }
+    html body .materials .phase-heading .phase-icon {
+      display: inline-flex; flex: 0 0 44px; width: 44px; height: 44px;
+      align-items: center; justify-content: center; margin: 0;
+      background: #efe3d5; color: #9a6e4c; border-radius: 4px;
+      font-size: 1.45rem; line-height: 1;
+    }
+    html body .materials .phase-heading strong {
+      display: block; margin: 0; color: #314237;
+      font: 800 .81rem/1.35 var(--default-font);
+    }
+    html body .materials .phase p.phase-description {
+      color: #667064; font: 500 .78rem/1.75 var(--default-font);
+      margin: 0 0 19px; flex: 1 1 auto;
+    }
+    html body .materials .phase p.phase-description b { color: #36493d; font-weight: 800; }
+    html body .materials .phase-pills { gap: 6px; margin-top: auto; }
+    html body .materials .phase-pills .idea-pill {
+      background: #ebe5d9; border-color: #ded3c3; color: #586458;
+      font: 800 .57rem/1.2 var(--default-font);
+      padding: 7px 10px; letter-spacing: .03em; white-space: nowrap;
+    }
+    /* Balanced emblem medallions: give the artwork breathing room inside the ivory ring. */
+    html body .header .brand-emblem { width: 52px; height: 52px; flex-basis: 52px; }
+    html body .footer .footer-about .logo .brand-emblem {
+      width: 64px; height: 64px; flex: 0 0 64px;
+      border: 1px solid #c5a98c; border-radius: 50%;
+      background: #fdf8f3; background-image: none; overflow: hidden;
+    }
+    html body .footer .footer-about .logo .brand-name {
+      color: #fff9ee; font: 800 16px/1.35 var(--default-font);
+      letter-spacing: .11em; text-transform: uppercase;
+    }
+    html body .inquiry #inquiry-focus-wrap[hidden] { display: none !important; }
+    @media (max-width: 767px) {
+      html body .header .brand-emblem { width: 43px; height: 43px; flex-basis: 43px; }
+      html body .footer .footer-about .logo .brand-emblem { width: 56px; height: 56px; flex-basis: 56px; }
+      html body .materials .phase { padding: 18px 15px; }
+      html body .materials .phase-heading { gap: 10px; }
+    }
+  </style>
+
+  <!-- Google Analytics: Hyphal Homes property -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-RZJ529WDTC"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){ dataLayer.push(arguments); }
+    gtag('js', new Date());
+    gtag('config', 'G-RZJ529WDTC');
+  </script>
+</head>
+<body class="index-page">
+
+  <header id="header" class="header d-flex align-items-center fixed-top">
+    <div class="container-fluid container-xl position-relative d-flex align-items-center justify-content-between">
+      <a href="#hero" class="logo d-flex align-items-center" aria-label="Hyphal Homes, back to top">
+        <span class="brand-emblem" aria-hidden="true"><img src="assets/img/logo.png" width="46" height="46" alt=""></span>
+        <span class="sitename">Hyphal <span>Homes</span></span>
+      </a>
+      <nav id="navmenu" class="navmenu" aria-label="Main navigation">
+        <ul>
+          <li><a href="#collections">Objects</a></li>
+          <li><a href="#materials">Materials</a></li>
+          <li><a href="#vision">Dwellings</a></li>
+          <li><a href="#inquiry">Inquire</a></li>
+          <!-- Restore this nav CTA when the dedicated Hyphal Homes shop is ready:
+          <li><a class="nav-shop" href="https://hyphalhealth.square.site/" target="_blank" rel="noopener noreferrer"><i class="bi bi-bag me-2" aria-hidden="true"></i>Shop</a></li>
+          -->
+        </ul>
+        <i class="mobile-nav-toggle d-xl-none bi bi-list" aria-label="Toggle navigation" role="button" tabindex="0"></i>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main">
+    <!-- Hero image: assets/img/hero.png -->
+    <section id="hero" class="hero section dark-background" aria-labelledby="hero-title">
+      <img class="hero-image" src="assets/img/hero.png" alt="Concept interior featuring natural wood and sculptural fungal-inspired lighting" fetchpriority="high">
+      <div class="info d-flex align-items-center">
+        <div class="container">
+          <div class="row" data-aos="fade-up" data-aos-delay="100">
+            <div class="col-lg-9 col-xl-8 hero-copy">
+              <span class="eyebrow light">Fungal Design &nbsp; / &nbsp; Natural Materials</span>
+              <h1 id="hero-title">Some things are better <span class="hero-grown">grown.</span></h1>
+              <p>Distinctive objects for today.<br><strong>Regenerative materials</strong> for what comes next.</p>
+              <div class="pill-row hero-pills" aria-label="Areas of exploration"><span class="idea-pill">Spalted wood</span><span class="idea-pill">Sculptural fungi</span><span class="idea-pill">Mycelium composites</span></div>
+              <!-- Update the shop destination when the dedicated storefront launches. -->
+              <a href="https://hyphalhealth.square.site/" target="_blank" rel="noopener noreferrer" class="button-solid">Shop now <i class="bi bi-bag" aria-hidden="true"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- THE OBJECTS: conceptual directions, not an invented product catalog -->
+    <section id="collections" class="constructions collections section" aria-labelledby="collections-title">
+      <div class="container section-title" data-aos="fade-up">
+        <span class="eyebrow">Objects &amp; Interiors</span>
+        <h2 id="collections-title">Made to live with.</h2>
+        <p>Functional pieces at the intersection of <strong>biology and design.</strong></p>
+      </div>
+      <div class="container">
+        <div class="row gy-4">
+          <div class="col-lg-4" data-aos="fade-up" data-aos-delay="100">
+            <article class="card-item">
+              <div class="card-bg"><img src="assets/img/spalted.png" alt="Concept arrangement of spalted wood wall accents and switch plates" loading="lazy"></div>
+              <div class="card-body">
+                                <h3>Spalted wood</h3>
+                <p><strong>Fungal patterns</strong> turn natural wood into distinctive surfaces, from wall decor to custom switch and outlet covers.</p>
+                <div class="pill-row"><span class="idea-pill">Wall decor</span><span class="idea-pill">Switch plates</span><span class="idea-pill">Spalting</span></div>
+              </div>
+            </article>
+          </div>
+          <div class="col-lg-4" data-aos="fade-up" data-aos-delay="200">
+            <article class="card-item">
+              <div class="card-bg"><img src="assets/img/art.png" alt="Concept of a reishi-inspired sculptural hanging light" loading="lazy"></div>
+              <div class="card-body">
+                                <h3>Sculptural fungi</h3>
+                <p>Antler-form reishi and other expressive growths become <strong>preserved art</strong>, installations, and sculptural lighting.</p>
+                <div class="pill-row"><span class="idea-pill">Reishi antlers</span><span class="idea-pill">Preserved art</span><span class="idea-pill">Lighting</span></div>
+              </div>
+            </article>
+          </div>
+          <div class="col-lg-4" data-aos="fade-up" data-aos-delay="300">
+            <article class="card-item">
+              <div class="card-bg"><img src="assets/img/hybrid.png" alt="Concept objects combining 3D printed forms, wood, and fungal materials" loading="lazy"></div>
+              <div class="card-body">
+                                <h3>Hybrid objects</h3>
+                <p><strong>Digital fabrication</strong> meets organic growth through 3D-printed forms, cultivated surfaces, and mixed-material objects.</p>
+                <div class="pill-row"><span class="idea-pill">3D printing</span><span class="idea-pill">Wood + fungi</span><span class="idea-pill">Custom grows</span></div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MATERIALS: from culture selection through prototypes -->
+    <section id="materials" class="alt-services materials section light-background" aria-labelledby="materials-title">
+      <div class="container">
+        <div class="material-heading" data-aos="fade-up">
+          <span class="eyebrow">Material Development</span>
+          <h2 id="materials-title">Design begins with the organism.</h2>
+          <p><strong>Genetics, cultivation, and fabrication</strong> work together to shape what fungi can grow into.</p>
+        </div>
+        <div class="row align-items-stretch gy-4 materials-layout">
+          <div class="features-image col-lg-5" data-aos="fade-up">
+            <img src="assets/img/composite.png" alt="Mycelium composite samples, molds, and fabrication tooling" loading="lazy">
+          </div>
+          <div class="col-lg-7 phase-column" data-aos="fade-up" data-aos-delay="100">
+            <div class="phase-grid" aria-label="Material development priorities">
+              <article class="phase">
+                <div class="phase-heading"><span class="phase-icon"><i class="bi bi-flower1" aria-hidden="true"></i></span><strong>Culture selection</strong></div>
+                <p class="phase-description">Preserve genetics and explore distinct <b>growth patterns</b>, textures, and forms.</p>
+                <div class="pill-row phase-pills"><span class="idea-pill">Cultures</span><span class="idea-pill">Genetics</span><span class="idea-pill">Selection</span></div>
+              </article>
+              <article class="phase">
+                <div class="phase-heading"><span class="phase-icon"><i class="bi bi-sliders2" aria-hidden="true"></i></span><strong>Guided growth</strong></div>
+                <p class="phase-description">Tailor substrates and conditions to encourage <b>desired traits</b>.</p>
+                <div class="pill-row phase-pills"><span class="idea-pill">Substrates</span><span class="idea-pill">Conditions</span><span class="idea-pill">Traits</span></div>
+              </article>
+              <article class="phase">
+                <div class="phase-heading"><span class="phase-icon"><i class="bi bi-bounding-box" aria-hidden="true"></i></span><strong>Grown forms</strong></div>
+                <p class="phase-description">Combine molds and <b>printed tooling</b> with living materials.</p>
+                <div class="pill-row phase-pills"><span class="idea-pill">Molds</span><span class="idea-pill">Blocks</span><span class="idea-pill">Composites</span></div>
+              </article>
+              <article class="phase">
+                <div class="phase-heading"><span class="phase-icon"><i class="bi bi-clipboard2-data" aria-hidden="true"></i></span><strong>Material studies</strong></div>
+                <p class="phase-description">Refine <b>finish, consistency, and durability</b> through iteration.</p>
+                <div class="pill-row phase-pills"><span class="idea-pill">Finishes</span><span class="idea-pill">Testing</span><span class="idea-pill">Iteration</span></div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FUTURE APPLICATIONS: visibly conceptual, without a premature research library -->
+    <section id="vision" class="alt-services vision section" aria-labelledby="vision-title">
+      <div class="container">
+        <div class="row align-items-stretch gy-4 vision-layout">
+          <div class="col-lg-6 order-2 order-lg-1" data-aos="fade-up">
+            <div class="feature-copy">
+              <span class="eyebrow">Longer Horizons</span>
+              <h2 id="vision-title">Beyond decoration.</h2>
+              <p>From materials to <strong>living systems</strong>, biology opens new ways to shape a more self-sufficient home.</p>
+              <div class="horizon-list">
+                <div class="horizon-item"><span class="horizon-icon"><i class="bi bi-bricks" aria-hidden="true"></i></span><div><h3>Grown materials</h3><p>Mycelium composites, modular blocks, and components with new possibilities for shape and fabrication.</p></div></div>
+                <div class="horizon-item"><span class="horizon-icon"><i class="bi bi-recycle" aria-hidden="true"></i></span><div><h3>Home-scale cycles</h3><p>Exploration of fungal roles in composting, resource recovery, food production, and filtration.</p></div></div>
+                <div class="horizon-item"><span class="horizon-icon"><i class="bi bi-house-heart" aria-hidden="true"></i></span><div><h3>Living habitats</h3><p>Long-term experiments in biologically informed shelters, material systems, and more self-sufficient spaces.</p></div></div>
+              </div>
+              <div class="pill-row mt-3"><span class="idea-pill">Circular systems</span><span class="idea-pill">Biofabricated habitats</span><span class="idea-pill">Biofiltration</span><span class="idea-pill">Home cultivation</span></div>
+            </div>
+          </div>
+          <div class="features-image col-lg-6 order-1 order-lg-2" data-aos="fade-up" data-aos-delay="100">
+            <img src="assets/img/concept.png" alt="Concept visualization of a regenerative home integrating fungal materials and circular growing systems" loading="lazy">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- A real cultivation image from Hyphal Farms grounds the wider vision. -->
+    <section id="studio" class="studio section" aria-labelledby="studio-title">
+      <div class="container">
+        <div class="row align-items-stretch gy-4 farm-layout">
+          <div class="col-lg-6 d-flex align-items-center" data-aos="fade-up">
+            <div class="farm-content">
+              <span class="eyebrow light">The Farm Connection</span>
+              <h2 id="studio-title">From cultivation to creation.</h2>
+              <p>An applied branch of the farm's <strong>genetics and cultivation research</strong>, exploring how selected cultures and guided growth can become materials, objects, and systems for the home.</p>
+              <a href="https://hyphalfarms.com/" target="_blank" rel="noopener noreferrer" class="button-solid farm-button mt-2"><i class="bi bi-flower1" aria-hidden="true"></i>Explore the farm</a>
+            </div>
+          </div>
+          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
+            <!-- Bring over a cultivation or research photograph from Hyphal Farms as assets/img/farm.png. -->
+            <div class="farm-image"><img src="assets/img/farm.png" alt="Mushroom cultivation and applied mycology at Hyphal Farms" loading="lazy"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- INQUIRY: Formspark direct endpoint; AJAX enhancement stays in this HTML only -->
+    <section id="inquiry" class="get-started inquiry section" aria-labelledby="inquiry-title">
+      <div class="container">
+        <div class="row justify-content-between align-items-center gy-5">
+          <div class="col-lg-5" data-aos="fade-up">
+            <div class="form-intro">
+              <span class="eyebrow">Inquiry &amp; Collaboration</span>
+              <h2 id="inquiry-title">Something in mind?</h2>
+              <p>From one-of-a-kind objects to material experiments and meaningful partnerships, share what you have in mind.</p>
+              <div class="opportunity-grid" aria-label="Inquiry opportunities">
+                <div class="opportunity-tile"><i class="bi bi-palette2" aria-hidden="true"></i><div><strong>Custom creations</strong><span>Art, decor, installations</span></div></div>
+                <div class="opportunity-tile"><i class="bi bi-layers" aria-hidden="true"></i><div><strong>Material development</strong><span>Prototypes, composites, tooling</span></div></div>
+                <div class="opportunity-tile"><i class="bi bi-people" aria-hidden="true"></i><div><strong>Collaborations</strong><span>Design, retail, and research</span></div></div>
+              </div>
+              <div class="contact-email">
+                <span class="eyebrow">Prefer email?</span>
+                <p class="mt-2 mb-0"><a href="mailto:contact@hyphal.homes" class="text-link">contact@hyphal.homes <i class="bi bi-envelope" aria-hidden="true"></i></a></p>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
+            <div class="inquiry-form-shell">
+            <form id="inquiry-form" action="https://submit-form.com/xzh7SW6Oh" method="POST" class="php-email-form">
+              <div class="form-topline"><span class="eyebrow">Start here</span><i class="bi bi-chat-square-text" aria-hidden="true"></i></div>
+              <h3>Tell us about your project</h3>
+              <!-- Simple honeypot; checked by the in-page submit handler. -->
+              <div class="bot-field" aria-hidden="true"><label for="site-url">Leave this field empty</label><input type="text" id="site-url" name="_honeypot" tabindex="-1" autocomplete="off"></div>
+              <input type="hidden" name="_email.subject" value="Hyphal Homes | New inquiry">
+              <input type="hidden" name="_email.from" value="Hyphal Homes">
+              <div class="row gy-3">
+                <div class="col-md-6">
+                  <label for="inquiry-name">Name</label>
+                  <input id="inquiry-name" type="text" class="form-control" name="name" autocomplete="name" maxlength="120" required>
+                </div>
+                <div class="col-md-6">
+                  <label for="inquiry-email">Email</label>
+                  <input id="inquiry-email" type="email" class="form-control" name="email" autocomplete="email" maxlength="200" required>
+                </div>
+                <div class="col-12">
+                  <label for="inquiry-interest">What brings you here?</label>
+                  <select id="inquiry-interest" class="form-select" name="interest" required>
+                    <option value="" selected disabled>Choose an inquiry type</option>
+                    <option value="Creation">Creation · Custom objects and art</option>
+                    <option value="Development">Development · Materials and systems</option>
+                    <option value="Collaboration">Collaboration · Working together</option>
+                  </select>
+                </div>
+                <div class="col-12" id="inquiry-focus-wrap" hidden>
+                  <label for="inquiry-focus" id="inquiry-focus-label">Area of interest</label>
+                  <select id="inquiry-focus" class="form-select" name="focus" disabled>
+                    <option value="" selected disabled>Choose an area</option>
+                  </select>
+                </div>
+                <div class="col-12">
+                  <label for="inquiry-timing">Timing <span class="optional-label">optional</span></label>
+                  <select id="inquiry-timing" class="form-select" name="timing">
+                    <option value="" selected>No specific timeline</option>
+                    <option value="Soon (1–3 months)">Within 1–3 months</option>
+                    <option value="Later (3+ months)">3+ months out</option>
+                    <option value="Flexible / exploratory">Flexible / exploratory</option>
+                  </select>
+                </div>
+                <div class="col-12">
+                  <label for="inquiry-message" id="inquiry-message-label">Your idea</label>
+                  <textarea id="inquiry-message" class="form-control" name="message" rows="5" minlength="10" maxlength="5000" placeholder="Tell us a little about your idea, project, or opportunity." required></textarea>
+                </div>
+                <div class="col-12">
+                  <button id="inquiry-submit" type="submit"><i class="bi bi-send" aria-hidden="true"></i>Send inquiry</button>
+                  <p id="inquiry-feedback" class="form-feedback" role="status" aria-live="polite"></p>
+                </div>
+              </div>
+            </form>
+            </div><!-- /inquiry-form-shell -->
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="footer" class="footer dark-background">
+    <div class="container footer-top">
+      <div class="row gy-3 align-items-start justify-content-between">
+        <div class="col-lg-4 col-md-5 footer-about">
+          <a href="#hero" class="logo d-flex align-items-center gap-3" aria-label="Hyphal Homes, back to top">
+            <span class="brand-emblem" aria-hidden="true"><img src="assets/img/logo.png" alt="" loading="lazy"></span>
+            <span class="brand-name">Hyphal Homes</span>
+          </a>
+          <p>Fungal design for living.</p>
+        </div>
+        <div class="col-lg-7 col-md-7 footer-links ecosystem-links">
+          <h4>The Hyphal Ecosystem</h4>
+          <ul class="ecosystem-grid">
+            <li><a href="https://hyphalfarms.com/" target="_blank" rel="noopener noreferrer"><i class="bi bi-flower1" aria-hidden="true"></i>Hyphal Farms</a></li>
+            <li><a href="https://hyphalhealth.com/" target="_blank" rel="noopener noreferrer"><i class="bi bi-heart-pulse" aria-hidden="true"></i>Hyphal Health</a></li>
+            <li><a href="https://hyphyve.com/" target="_blank" rel="noopener noreferrer"><i class="bi bi-mortarboard" aria-hidden="true"></i>HyPhyve</a></li>
+            <li><a href="https://thehyphalknot.com/" target="_blank" rel="noopener noreferrer"><i class="bi bi-mic" aria-hidden="true"></i>The Hyphal Knot</a></li>
+            <li><a href="https://hyphalspace.com/" target="_blank" rel="noopener noreferrer"><i class="bi bi-stars" aria-hidden="true"></i>Hyphal Space</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="container copyright mt-3">
+      <span>&copy; <span id="copyright-year">2026</span> Hyphal Homes. All rights reserved.</span>
+    </div>
+  </footer>
+
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center" aria-label="Back to top"><i class="bi bi-arrow-up-short" aria-hidden="true"></i></a>
+  <div id="preloader"></div>
+
+  <!-- Original vendor dependencies kept for the supplied, unchanged main.js -->
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/aos/aos.js"></script>
+  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+  <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
+  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+  <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
+  <script src="assets/js/main.js"></script>
+
+  <!-- Formspark AJAX submission: successful submissions stay on this page. -->
+  <script>
+    document.getElementById('copyright-year').textContent = new Date().getFullYear();
+    const navToggle = document.querySelector('.mobile-nav-toggle');
+    if (navToggle) {
+      navToggle.addEventListener('keydown', function (event) {
+        if (event.key === 'Enter' || event.key === ' ') {
+          event.preventDefault();
+          navToggle.click();
+        }
+      });
+    }
+    const inquiryTypes = {
+      Creation: {
+        label: 'What kind of creation?',
+        messageLabel: 'What would you like made?',
+        placeholder: 'Describe the object, space, size, materials, or inspiration you have in mind.',
+        options: ['Spalted wood and decor', 'Sculptural art or lighting', 'Custom or hybrid object', 'Something else']
+      },
+      Development: {
+        label: 'Development focus',
+        messageLabel: 'What are you exploring?',
+        placeholder: 'Share the material, biological process, prototype, or problem you are exploring.',
+        options: ['Mycelium composites', 'Cultivation and genetics', 'Molds and fabrication', 'Home systems and applications']
+      },
+      Collaboration: {
+        label: 'Collaboration focus',
+        messageLabel: 'What could we work on together?',
+        placeholder: 'Tell us about your work, the opportunity, and what collaboration could look like.',
+        options: ['Design and creative work', 'Research and technical work', 'Retail and wholesale', 'Other partnership']
+      }
+    };
+    const inquiryType = document.getElementById('inquiry-interest');
+    const focusWrap = document.getElementById('inquiry-focus-wrap');
+    const focusSelect = document.getElementById('inquiry-focus');
+    const focusLabel = document.getElementById('inquiry-focus-label');
+    const messageField = document.getElementById('inquiry-message');
+    const messageLabel = document.getElementById('inquiry-message-label');
+    const emailSubject = document.querySelector('#inquiry-form input[name="_email.subject"]');
+    function updateInquiryFocus() {
+      const config = inquiryTypes[inquiryType.value];
+      focusSelect.replaceChildren(new Option('Choose an area', '', true, true));
+      focusSelect.options[0].disabled = true;
+      focusWrap.hidden = !config;
+      focusSelect.disabled = !config;
+      focusSelect.required = !!config;
+      focusLabel.textContent = config ? config.label : 'Area of interest';
+      messageLabel.textContent = config ? config.messageLabel : 'Your idea';
+      messageField.placeholder = config ? config.placeholder : 'Tell us a little about your idea, project, or opportunity.';
+      emailSubject.value = config ? `Hyphal Homes | ${inquiryType.value} inquiry` : 'Hyphal Homes | New inquiry';
+      if (config) config.options.forEach(item => focusSelect.add(new Option(item, item)));
+    }
+    inquiryType.addEventListener('change', updateInquiryFocus);
+    const inquiryForm = document.getElementById('inquiry-form');
+    inquiryForm.addEventListener('submit', async function (event) {
+      event.preventDefault();
+      if (!inquiryForm.reportValidity()) return;
+
+      const feedback = document.getElementById('inquiry-feedback');
+      const button = document.getElementById('inquiry-submit');
+      const data = Object.fromEntries(new FormData(inquiryForm).entries());
+      if (data._honeypot) {
+        feedback.dataset.state = 'success';
+        feedback.textContent = 'Thanks. Your message has been received.';
+        inquiryForm.reset();
+        updateInquiryFocus();
+        return;
+      }
+      delete data._honeypot;
+      button.disabled = true;
+      feedback.dataset.state = '';
+      feedback.textContent = 'Sending your inquiry…';
+      try {
+        const response = await fetch(inquiryForm.action, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+          body: JSON.stringify(data)
+        });
+        if (!response.ok) throw new Error('Submission rejected (' + response.status + ')');
+        feedback.dataset.state = 'success';
+        feedback.textContent = 'Thank you. Your inquiry was sent successfully. We will be in touch.';
+        inquiryForm.reset();
+        updateInquiryFocus();
+      } catch (error) {
+        feedback.dataset.state = 'error';
+        feedback.textContent = 'We could not send your message. Please try again or email contact@hyphal.homes.';
+      } finally {
+        button.disabled = false;
+      }
+    });
+  </script>
+</body>
+</html>
