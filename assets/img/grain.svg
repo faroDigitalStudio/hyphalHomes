@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" fill="none">
+ <defs>
+  <path id="vein" d="M-400 207C-244 70 -106 261 54 145S259 106 391 9S615 10 845-155"/>
+  <g id="wave" stroke="currentColor">
+   <use href="#vein" y="0"/><use href="#vein" y="3.5"/><use href="#vein" x="3" y="7"/><use href="#vein" x="9" y="19"/><use href="#vein" x="13" y="26"/><use href="#vein" x="28" y="35" stroke-width="2"/>
+  </g>
+  <g id="group" color="#fcefcf" stroke-width=".65">
+   <use href="#wave" x="-31" y="-114"/><use href="#wave" x="-23" y="-75"/><use href="#wave" x="-25" y="-37"/><use href="#wave" x="0" y="15"/>
+   <use href="#wave" x="7" y="58"/><use href="#wave" x="21" y="109"/><use href="#wave" x="43" y="171"/><use href="#wave" x="54" y="242"/><use href="#wave" x="68" y="294"/><use href="#wave" x="37" y="348"/><use href="#wave" x="64" y="408"/><use href="#wave" x="88" y="445"/>
+  </g>
+ </defs>
+ <use href="#group" opacity=".6"/><use href="#group" transform="translate(5 6)" opacity=".35"/>
+ <path d="M-15 176C66 147 64 86 152 83C246 80 203 10 284 -8M-5 190C62 168 53 135 127 133S147 77 210 72S264 33 298 -2M22 388Q146 259 187 265C284 273 310 174 420 167C508 161 450 106 556 78Q609 66 623 30M82 400C173 281 240 355 273 259C291 207 377 295 463 225S504 207 609 148M340 366Q379 318 433 322C524 326 511 246 620 235" stroke="#fcefcf" stroke-width="1.75"/>
+</svg>
